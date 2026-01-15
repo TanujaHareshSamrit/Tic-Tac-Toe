@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe - 2 Player & AI</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <h1>Tic Tac Toe</h1>
+
+    <div class="mode-selector">
+        <button class="mode-btn active" id="btn2P">2 Players</button>
+        <button class="mode-btn" id="btnAI">vs Computer</button>
+    </div>
+
+    <div class="status" id="status">Player X's Turn</div>
+
+    <div class="board" id="board">
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+    </div>
+
+    <div class="controls">
+        <button class="restart-btn" id="restartBtn">Restart Game</button>
+    </div>
+
+    <!-- Custom Winner Modal -->
+    <div class="overlay" id="overlay"></div>
+    <div class="modal" id="modal">
+        <h2 id="modalText">Winner!</h2>
+        <button class="modal-btn" id="modalBtn">Play Again</button>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
